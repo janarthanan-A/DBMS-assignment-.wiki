@@ -4,7 +4,7 @@ CREATE TABLE Employees ( EmpID INT PRIMARY KEY, Name VARCHAR(50), DeptID INT, FO
 
 INSERT INTO Departments (DeptID, DeptName) VALUES (1, 'HR'), (2, 'Engineering'), (3, 'Marketing');
 
-INSERT INTO Employees (EmpID, Name, DeptID) VALUES (1, 'Sundar', 1), (2, 'Mukesh', 2), (3, 'Nithin', NULL), (4, 'Dev', 1);
+INSERT INTO Employees (EmpID, Name, DeptID) VALUES (1, 'jana', 1), (2, 'vicky', 2), (3, 'arun', NULL), (4, 'ram', 1);
 
 SELECT * FROM Employees; SELECT * FROM Departments;
 
