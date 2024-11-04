@@ -9,3 +9,6 @@ INSERT INTO ENPl (emp_id,emp_name, job_title, project_id) VALUES (1,'Ram', 'Deve
 SELECT * FROM projectss;
 
 SELECT * FROM EMPl;
+
+
+![image](https://github.com/user-attachments/assets/a4e4c3bb-799f-4d92-bf48-a6029b5968c0)
