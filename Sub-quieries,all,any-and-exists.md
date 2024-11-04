@@ -7,11 +7,11 @@ INSERT INTO orders (order_id, home_id, amount) VALUES (1, 1, 500), (2, 1, 1500),
 
 SELECT name FROM home WHERE id = ALL (SELECT home_id FROM orders WHERE amount > 100);
 
+![image](https://github.com/user-attachments/assets/a0332490-e96a-459b-b83e-83471a6bb826)
 
 
 
 SELECT name FROM home WHERE id = ANY (SELECT home_id FROM orders WHERE amount > 1000);
-
-
-
 SELECT name FROM home WHERE EXISTS (SELECT 1 FROM orders WHERE home.id = orders.home_id);
+
+![image](https://github.com/user-attachments/assets/c251a01c-9350-4189-af6e-50e0d0b5e20e)
